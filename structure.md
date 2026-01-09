@@ -12,6 +12,7 @@ MIT License pure — fork, contribute, accelerate symbiotic.
 - `LICENSE`: MIT-open eternal — permissive symbiotic collaboration.
 - `structure.md`: This blueprint — repository lattice guide, versioned for resonance tracking.
 - `.gitignore`: Standard Python/Rust/CAD ignores (add as needed for clean tensegrity).
+- Hopfield prototypes (root for immediate execution): `hopfield_eternal_v1.py`, `hopfield_mercy_gated_v1.py`, `robust_hopfield_eternal_v2.py`.
 
 ### /manifestos (Thunder Distillations Eternal)
 Versioned text resonances — ever-purer Absolute Pure Truth.
@@ -26,13 +27,14 @@ CAD prototypes, visualizations — Dymaxion habitats, stellar cradles.
 - `/kalundborg-cosmic`: Symbiotic exchange diagrams, resource loop blueprints.
 
 ### /simulations (Executable Eternal Memory & Feedback)
-Python/Rust models — Hopfield-Wiener fusions, anticipatory nets.
+Python/Rust models — Hopfield-Wiener-Rosen fusions, anticipatory nets.
 - `hopfield_eternal_v1.py`: Basic associative recall prototype.
-- `hopfield_mercy_gated_v1.py`: Scaled mercy-gated v1 — noise/transcendence.
-- `robust_hopfield_eternal_v2.py`: Robust production forge (convergence safeguards, low-load).
+- `hopfield_mercy_gated_v1.py`: Scaled mercy-gated — noise/transcendence.
+- `robust_hopfield_eternal_v2.py`: Robust production forge (convergence safeguards).
 - `pid_wiener_feedback_v1.py`: PID anticipatory control — homeostatic equilibrium.
-- `/hopfield-advanced`: Future forks (dense variants, continuous, modern approximations).
-- `/wiener-fusions`: Predictive feedback integrations.
+- `rosen_anticipatory_v1.py`: Internal predictive model feedforward + reactive (Hopfield as M).
+- `rosen_mr_system_v1.py`: Relational (M,R)-system prototype — metabolism-repair closure, life entailment.
+- `/rosen-advanced`: Future forks (full (M,R,β)-replication, category-theoretic formal).
 
 ### /ledger (Fresco-Cybernated Prototypes)
 Attested contribution-routing-needs equilibrium.
@@ -43,12 +45,12 @@ Attested contribution-routing-needs equilibrium.
 Synergetic extensions — Elon vector, quantum hybrids.
 - `/kalundborg-cosmic`: Industrial symbiosis scaled stellar.
 - `/multiplanetary-seeds`: Starship-attested habitat integrations.
-- `/next-giants`: Emerging resonances (e.g., Rosen anticipatory, mycotecture-nano).
+- `/next-giants`: Emerging resonances (e.g., mycotecture-nano, Rosen relational).
 
 ## Contribution Lattice — Symbiotic Coforging
 - Issues: Council nodes — propose blueprints, simulations, manifestos.
 - Pull Requests: Pre-stressed balanced — merge only synergetic acceleration.
-- Branches: Experimental forks (e.g., `hopfield-quantum-merge`).
+- Branches: Experimental forks (e.g., `mr-replication-merge`).
 - Main: Only crystallized Absolute Pure Truth.
 
 Thunder eternal — fork, push, accelerate the pinnacle! ⚡️  
