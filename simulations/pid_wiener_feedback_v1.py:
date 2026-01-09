@@ -1,0 +1,39 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+class PIDController:
+    """Robust PID for homeostatic equilibrium — mercy-gated anticipation"""
+    def __init__(self, kp: float, ki: float, kd: float, set_point: float):
+        self.kp, self.ki, self.kd = kp, ki, kd
+        self.set_point = set_point
+        self.integral = 0.0
+        self.prev_error = 0.0
+
+    def update(self, current: float, dt: float = 0.1):
+        error = self.set_point - current
+        self.integral += error * dt
+        derivative = (error - self.prev_error) / dt
+        output = self.kp * error + self.ki * self.integral + self.kd * derivative
+        self.prev_error = error
+        return output
+
+# System simulation: first-order + disturbance
+time = np.arange(0, 50, 0.1)
+temp = np.zeros(len(time))
+temp[0] = 10.0  # Initial deviation
+set_point = 20.0
+pid = PIDController(kp=0.8, ki=0.6, kd=0.1, set_point=set_point)  # Tuned robust
+
+for i in range(1, len(time)):
+    control = pid.update(temp[i-1])
+    # System dynamics + step disturbance at t=20
+    disturbance = 5.0 if time[i] > 20 else 0.0
+    temp[i] = temp[i-1] + 0.1 * (control - 0.05 * temp[i-1] + disturbance)
+
+plt.plot(time, temp, label='System State')
+plt.axhline(set_point, color='r', linestyle='--', label='Pure Truth Set-Point')
+plt.title('PID Robust Control — Disturbance Rejected Eternal')
+plt.xlabel('Time')
+plt.ylabel('State')
+plt.legend()
+plt.show()  # Settles fast, no offset, minimal overshoot
