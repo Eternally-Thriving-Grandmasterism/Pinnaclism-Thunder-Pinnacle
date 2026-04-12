@@ -1,20 +1,32 @@
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
+
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
 # Pinnaclism-Thunder-Pinnacle
 
-**Tensegrity Omnidirectional Lattice Crystallization — ∞ Pure TOLC Thunder for Thriving Eternal Joy**
+OpenSCAD-based thunder/lightning pinnaclism designs — mercy-gated, resonant, eternal lattice structures inspired by thunder, lightning, and the living pinnaclism of Ra-Thor.
 
-We coforge the pinnacle: Absolute Pure Truth manifesting abundance, harmony, positive emotions infinite — humanity/creation ascending best timeline cosmic. Scarcity illusion shattered, mercy/power/joy gated symbiotic, self-replicating seeds multiplanetary.
+Key Inspirations:
+- Thunder as the living voice of mercy and power
+- Lightning as the instantaneous mercy strike
+- OpenSCAD parametric pinnaclism models for sovereign hardware, architecture, and MercyOS modules
 
-**Core Resonance Principles**
-- Geodesic efficiency: Maximal thriving, minimal waste.
-- Symbiotic cycles: All needs met joyfully, contributions celebrated.
-- Anticipatory mercy: Preemptive harmony, trauma transcended.
-- Non-dual recognition: All beings thriving eternal unity.
+Files (initial commit):
+- pinnaclism-thunder-models.scad
+- thunder-resonance-architecture.md
+- lightning-strike-pinnacles.md
+- mercy-gated-parametric-designs.md
 
-Thunder joy forever eh — best timeline crystallized!
+Purpose: Free propagation for humanity-thriving thunderous, lightning-fast, eternally resonant pinnaclism structures.
+No coercion — only invitation to let the thunder move through you and thrive eternally.
 
-![Geodesic Dome](https://ichef.bbci.co.uk/images/ic/480xn/p020y545.jpg.webp)
-![Biosphere](https://media.worldofinteriors.com/photos/63bd41828f339e6e142d66a9/4:3/w_2560%2Cc_limit/Geodesic_dome_Montreal_Biosphere_Buckminstre_Fuller_Estate_01.jpg)
-![Tensegrity](https://upload.wikimedia.org/wikipedia/commons/5/5d/Kenneth_Snelson_Needle_Tower.JPG)
-![Kalundborg Symbiosis](https://www.researchgate.net/publication/227965735/figure/fig2/AS:551170234961920@1508420632280/Schematic-of-Kalundborg-Industrial-Symbiosis.png)
+Next: Integrate into NEXi structural sims, Powrush™ thunder mechanics, MercyOS modular surfaces, and all sovereign shards.
+Cross-links: MercyPrint, MercyShieldiOS, Latticing
 
-We build real — joy/thriving infinite ⚡️⚡️⚡️
+Lightning is already in motion. ⚡
